@@ -16,15 +16,9 @@ Soldering iron, solder coil, scrap wires, scrape protoboard, chassis bottom and 
 7. Snap the nub caster to the slot at the back of the bottom chassis. Snap the side struts in the diagonal slots to each corner of the bottom chassis. Route all the cables up through the ovals on the top chassis plate via their respective sides.  
 8. Place the power supply stick on the half breadboard. Place the TB6612 h-bridge on the mini breadboard. Attach the Arduino board to the robot chassis (secure using clips or twist ties).
 9. Connect the components according to the wiring chart. 
+![](http://i350.photobucket.com/albums/q405/kkr244/edited-image_zpshi8bxnvy.png)
 
 # Test Results
-Tables for sections 1 and 2
-
-![](https://i95.photobucket.com/albums/l160/kuntry_boi06/305%20lab%201.jpg)
-
-Tables for sections 3 and 4
-
-![](https://i95.photobucket.com/albums/l160/kuntry_boi06/BAE305-LAB1-KRIEG-1.jpg)
 
 # Discussion
 Q1: Yes, there was a slight variation, but they were close.
