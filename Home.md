@@ -14,17 +14,18 @@ Soldering iron, solder coil, scrap wires, scrape protoboard, chassis bottom and 
 5. Take the line follower mount and place the 3 line follower boards, all facing the same direction with the gear icon facing upward. Snap the line follower plate on top, securing the boards. Using female-male jumper wires, place gnd (black), vcc (red), out (white) to each board. Snap the assembly under the front of the chassis. 
 6. Put the 4 AA batteries into the pack, as directed. Apply the battery pack clip to secure the pack to the chassis bottom. 
 7. Snap the nub caster to the slot at the back of the bottom chassis. Snap the side struts in the diagonal slots to each corner of the bottom chassis. Route all the cables up through the ovals on the top chassis plate via their respective sides.  
-8. Place the power supply stick on the half breadboard. Place the TB6612 h-bridge on the mini breadboard. Attach the Arduino board to the robot chassis (secure using clips or twist ties).
+8. Place the power supply stick on the half breadboard. Place the TB6612 h-bridge on the mini breadboard. Attach the Arduino (Redboard) board to the robot chassis (secure using clips or twist ties).
 9. Connect the components according to the wiring chart. 
 ![](http://i350.photobucket.com/albums/q405/kkr244/edited-image_zpshi8bxnvy.png)
+10. Snap the chassis top onto the body.
+# Logistics
+Below are how the wiring looks on the robot car. 
 
-# Test Results
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG-6293_zpss2a9ooxx.jpg)
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG-6297_zpsz1bsdyty.jpg)
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG-6294_zpse09hfs03.jpg)
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG-6298_zpshzv8rpia.jpg)
 
 # Discussion
-Q1: Yes, there was a slight variation, but they were close.
 
-Q2: They are all approximately 0.2- 0.3V above the DMM measurement.
-
-Q3: Yes, they do agree the values did not deviate more than roughly 0.02- 0.03 kHz from each other.
-
-Overall lab 1 was a reintroduction to basic circuit and lab components that will be used throughout the rest of the semester. The goal was to get comfortable with the equipment and test its accuracy/ precision when measuring various subjects. All the equipment used fell within the tolerance or acceptable value range of what was expected. Additionally, GitHub was introduced to become familiar with how to operate its basic functions, while confusing at first it is not to difficult to figure out. 
+Soldering is difficult, however after some practice and help it became easier. Initially one wheel drove forward and the other backward. To fix the different direction, the red and black wires on the motor that was driving backwards was simply swithced to chage the direction. The robot car itself ran fine under the program, however did not work quite as well as expected. The line follower boards act as sensors to turn the car, however they were too far off the ground for it to work effectively. Solutions were discussed on how to address the problem, however no conclusion was met.  
